@@ -30,9 +30,38 @@
       ],
       "downloadUrl": "downloads/OpenArena.zip",
       "leaderboard": [],
-      "serverAddress": "192.168.222.103:27960",
-      "localServer": true,
-      "liveScoring": true
+      "serverAddress": "192.168.222.103:27960"
+    },
+    {
+      "id": "bombsquad",
+      "title": "BombSquad",
+      "featured": false,
+      "categories": [
+        "Party",
+        "Actie",
+        "Minigames"
+      ],
+      "genre": "Physics-based Party Game",
+      "players": "2–8+",
+      "mode": "Minigames / Free-for-all / Teams",
+      "platforms": [
+        "Windows"
+      ],
+      "license": "Gratis",
+      "serverInfo": "Dedicated Linux-server",
+      "shortDescription": "Een chaotische partygame vol explosies, gekke physics, power-ups en hilarische minigames.",
+      "description": "Neem het tegen elkaar op in explosieve minigames, ijshockey, Capture the Flag en King of the Hill. Gooi je tegenstanders van platforms en probeer als laatste over te blijven. \n\n Open BombSquad, ga naar Gather en verbind via Manual met de server op 192.168.222.105:43210.",
+      "boxImage": "assets/bombsquad/box.jpg",
+      "heroImage": "assets/bombsquad/hero.png",
+      "screenshots": [
+        "assets/bombsquad/1.jpg",
+        "assets/bombsquad/2.png",
+        "assets/bombsquad/3.webp",
+        "assets/bombsquad/4.webp"
+      ],
+      "downloadUrl": "downloads/BombSquad_Windows_1.8.10.zip",
+      "leaderboard": [],
+      "serverAddress": "192.168.222.105:43210"
     },
     {
       "id": "assaultcube",
@@ -63,9 +92,7 @@
       ],
       "downloadUrl": "downloads/AssaultCube_v1.3.0.2_LockdownEdition.exe",
       "leaderboard": [],
-      "serverAddress": "192.168.222.101 28763",
-      "localServer": true,
-      "liveScoring": true
+      "serverAddress": "192.168.222.101 28763"
     },
     {
       "id": "etlegacy",
@@ -96,8 +123,7 @@
       ],
       "downloadUrl": "downloads/etlegacy-v2.86.2-x86.exe",
       "leaderboard": [],
-      "serverAddress": "192.168.222.102:27960",
-      "localServer": true
+      "serverAddress": "192.168.222.102:27960"
     },
     {
       "id": "hedgewars",
@@ -247,8 +273,7 @@
       ],
       "downloadUrl": "downloads/SuperTuxKart-1.5-installer-x86_64.exe",
       "leaderboard": [],
-      "serverAddress": "192.168.222.104:2759",
-      "localServer": true
+      "serverAddress": "192.168.222.104:2759"
     },
     {
       "id": "unrealgold",
@@ -345,9 +370,7 @@
           "score": 16
         }
       ],
-      "serverAddress": "192.168.222.100:26000",
-      "localServer": true,
-      "liveScoring": true
+      "serverAddress": "192.168.222.100:26000"
     },
     {
       "id": "linux",
